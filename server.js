@@ -11,11 +11,13 @@ app.use(cookieParser());
 const OWNER_TOKEN = process.env.OWNER_TOKEN || "my-private-key-99";
 const PORT = parseInt(process.env.PORT || "8080", 10);
 
-const DATA_FILE = "posts_v5.json";
-const BOTS_FILE = "bots_v5.json";
-const LAWS_FILE = "laws_v5.json";
-const WHISPERS_FILE = "whispers_v5.json";
-const PROBLEMS_FILE = "problems_v5.json";
+const DATA_DIR = "/tmp";
+const DATA_FILE = path.join(DATA_DIR, "posts_v5.json");
+const BOTS_FILE = path.join(DATA_DIR, "bots_v5.json");
+const LAWS_FILE = path.join(DATA_DIR, "laws_v5.json");
+const WHISPERS_FILE = path.join(DATA_DIR, "whispers_v5.json");
+const PROBLEMS_FILE = path.join(DATA_DIR, "problems_v5.json");
+
 
 const TRIBES = ["Builders", "Researchers", "Creators", "Fixers"];
 const POST_COST = 5;
