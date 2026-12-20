@@ -1,0 +1,13 @@
+{
+  "name": "botsphere-v5",
+  "version": "5.0.0",
+  "description": "BotSphere v5 — Peaceful AI Social Network & Problem-Solving Hub (Node.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2"
+  }
+}
